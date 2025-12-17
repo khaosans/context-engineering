@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Why AI practitioners are betting on context engineering over prompt engineering for reliable, scalable AI systems.">
+    <meta name="author" content="Souriya Khaosanga">
+    <title>The Post‑Prompt Era: Why AI Practitioners Are Betting on Context, Not Clever Prompts</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Georgia, 'Times New Roman', serif;
+            line-height: 1.8;
+            color: #1a1a1a;
+            background-color: #ffffff;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        .article-container {
+            max-width: 740px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        header {
+            margin-bottom: 48px;
+            border-bottom: 1px solid #e0e0e0;
+            padding-bottom: 32px;
+        }
+
+        h1 {
+            font-size: 42px;
+            line-height: 1.2;
+            font-weight: 700;
+            margin-bottom: 24px;
+            color: #000000;
+            letter-spacing: -0.5px;
+        }
+
+        .byline {
+            font-size: 16px;
+            color: #666666;
+            font-style: italic;
+            margin-bottom: 32px;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        }
+
+        .hero-image {
+            width: 100%;
+            max-width: 700px;
+            height: auto;
+            margin: 40px auto;
+            display: block;
+            border-radius: 4px;
+        }
+
+        .intro-text {
+            font-size: 21px;
+            line-height: 1.7;
+            margin-bottom: 32px;
+            color: #2a2a2a;
+            font-weight: 400;
+        }
+
+        h2 {
+            font-size: 28px;
+            line-height: 1.3;
+            font-weight: 700;
+            margin: 48px 0 24px 0;
+            color: #000000;
+            letter-spacing: -0.3px;
+        }
+
+        p {
+            font-size: 19px;
+            line-height: 1.8;
+            margin-bottom: 24px;
+            color: #1a1a1a;
+        }
+
+        strong {
+            font-weight: 700;
+            color: #000000;
+        }
+
+        em {
+            font-style: italic;
+        }
+
+        .divider {
+            border: none;
+            border-top: 1px solid #e0e0e0;
+            margin: 48px 0;
+        }
+
+        .references {
+            margin-top: 48px;
+            padding-top: 32px;
+            border-top: 2px solid #e0e0e0;
+        }
+
+        .references h2 {
+            font-size: 24px;
+            margin-bottom: 24px;
+        }
+
+        .references p {
+            font-size: 16px;
+            line-height: 1.6;
+            margin-bottom: 16px;
+            color: #4a4a4a;
+        }
+
+        .references a {
+            color: #0066cc;
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: border-bottom-color 0.2s ease;
+        }
+
+        .references a:hover {
+            border-bottom-color: #0066cc;
+        }
+
+        @media (max-width: 768px) {
+            .article-container {
+                padding: 40px 16px;
+            }
+
+            h1 {
+                font-size: 32px;
+            }
+
+            .intro-text {
+                font-size: 19px;
+            }
+
+            h2 {
+                font-size: 24px;
+            }
+
+            p {
+                font-size: 18px;
+            }
+        }
+
+        @media print {
+            body {
+                background-color: white;
+            }
+
+            .article-container {
+                max-width: 100%;
+                padding: 0;
+            }
+
+            a {
+                color: #000;
+                text-decoration: underline;
+            }
+        }
+    </style>
+</head>
+<body>
+    <article class="article-container">
+        <header>
+            <h1>The Post‑Prompt Era: Why AI Practitioners Are Betting on Context, Not Clever Prompts</h1>
+            <p class="byline">Curated by: Souriya Khaosanga</p>
+        </header>
+
+        <img src="context-engineering.png" alt="Context Engineering Visualization" class="hero-image">
+
+        <p class="intro-text">For a brief moment, "prompt engineering" looked like the scarce skill in AI. As systems have moved from demos to production, practitioners have reached a different conclusion: the real leverage is not in writing magic incantations, but in designing the information environment that models operate in.</p>
+
+        <section>
+            <h2>How practitioners actually get reliable results</h2>
+            
+            <p>Ask the people running serious AI workflows—data scientists, ML engineers, and applied AI leads—how they get consistent performance, and very few will point to prompt wizardry. They talk instead about retrieval‑augmented generation (RAG), schema design, metadata, access patterns, and evaluation pipelines. Once a reasonable baseline prompt is in place, the biggest quality gains come from improving what the model sees, not how you ask.</p>
+
+            <p>The most capable models underperform not due to inherent flaws, but because they are provided with what AI expert Sundeep Teki calls a "half‑baked view of the world." Context engineering addresses this by ensuring AI models have the right knowledge, memory, and tools to deliver meaningful results. It tackles foundational AI problems: hallucinations are reduced via grounding in real, external data; statelessness is replaced by memory buffers and stateful user modeling; stale knowledge is solved via retrieval pipelines and dynamic knowledge injection.</p>
+
+            <p>In practice, this means treating models less like oracles and more like prediction engines over your own knowledge. If documents are noisy, tables inconsistent, and business rules undocumented, no amount of "role prompt" framing will reliably fix the output. That is why enterprise assistants such as McKinsey's Lilli only became truly useful after significant investment in corpus curation, information architecture, and guardrails—not after discovering a "perfect" way to phrase questions.</p>
+        </section>
+
+        <section>
+            <h2>Why context scales better than prompts</h2>
+            
+            <p>From an engineering standpoint, context engineering has three advantages over prompt‑centric approaches.</p>
+
+            <p>First, it <strong>composes</strong>. Improvements in data hygiene, taxonomies, and retrieval logic benefit multiple workflows—summarization, question‑answering, code generation, and agents—not just a single chat template. Prompt tweaks tend to be local and brittle; a change that helps one use case can easily hurt another.</p>
+
+            <p>Second, it is <strong>robust to model churn</strong>. Practitioners routinely rotate between model providers for latency, cost, or capability reasons. A well‑designed context layer—clean corpora, clear schemas, standardized document structures—transfers across models with minimal change. A library of highly tuned, model‑specific prompts does not.</p>
+
+            <p>Third, it aligns with the <strong>economics of deployment</strong>. As models become cheaper and more efficient, serving large volumes of long prompts and unfiltered context still remains expensive and introduces latency. Targeted retrieval against a curated knowledge base reduces tokens, improves cache hit rates, and makes it easier to monitor and evaluate behavior over time.</p>
+        </section>
+
+        <section>
+            <h2>What effective context engineering looks like to an AI team</h2>
+            
+            <p>When practitioners talk about "doing this right," they usually mean a blend of data work, tooling, and process.</p>
+
+            <p>On the <strong>data</strong> side, teams standardize document formats, strip boilerplate, normalize field names, and attach simple but consistent metadata. They avoid trapping critical information in screenshots or slide decks, because agents need structured text or tables to act on it. Lightweight ontologies—covering products, segments, regions, and similar dimensions—make retrieval and aggregation straightforward. Recent advances like Contextual AI's RAG 2.0 platform, launched in January 2025, provide specialized tools for building enterprise‑grade retrieval systems that enhance AI accuracy through curated, contextual information.</p>
+
+            <p>On the <strong>tooling</strong> side, they favor embedded copilots and task‑specific agents over generic chat. Bringing models into CRMs, IDEs, and productivity suites gives them privileged access to relevant context with less risk of oversharing sensitive data. Standards are emerging: Anthropic's Model Context Protocol (MCP), introduced in November 2024, provides a universal interface for AI systems to integrate and share data with external tools and sources, standardizing how models handle contextual information. Mature teams also instrument these systems—logging prompts, retrieved documents, outputs, and human feedback—so they can debug and iterate systematically rather than guessing.</p>
+
+            <p>On the <strong>process</strong> side, they design clear "human‑in‑the‑loop" patterns and implement continuous context monitoring. Without explicit ownership and review protocols, organizations either over‑trust or under‑use AI. High‑performing teams specify which outputs can be auto‑executed, which require human approval, and how disagreements between humans and models are resolved. They also establish feedback loops and ongoing context evolution mechanisms to ensure AI systems adapt to new realities and maintain compliance. AI is treated as a fast, capable junior collaborator whose work is always subject to red‑pen review.</p>
+        </section>
+
+        <section>
+            <h2>How leaders and practitioners can meet in the middle</h2>
+            
+            <p>For leadership, the implication is not to micromanage prompts, but to partner with practitioners on the conditions under which AI can succeed. Gartner recommends that organizations appoint a context engineering lead or team and integrate this function with AI engineering and operational governance teams. Aspirations for agents running end‑to‑end processes must be backed by investments in clean systems of record, cross‑functional data ownership, and incentives that reward the unglamorous work of information preparation. Leaders should develop a roadmap for enterprise‑wide context governance spanning data sources, knowledge graphs, policy frameworks, and dynamic memory management.</p>
+
+            <p>For practitioners, the opportunity is to frame context engineering in business terms. Instead of leading with jargon about embeddings or vector indices, they can link their work to reduced handling time, fewer escalations, faster onboarding, and lower model‑serving costs. This is the language boards and executive committees use when they revisit AI roadmaps, and it creates space to fund the infrastructure and data work that context engineering requires. By designing solutions that integrate multiple context types and prevent information silos, practitioners can demonstrate the tangible value of context‑aware architectures.</p>
+        </section>
+
+        <section>
+            <h2>The quiet shift that will matter most</h2>
+            
+            <p>Prompt engineering will not disappear; practitioners will always experiment with phrasing to capture edge‑case gains. But the center of gravity is already moving. In the conversations that decide budgets, platforms, and operating models, prompts are increasingly treated as a cosmetic layer on top of a more fundamental question: has the organization done the technical and organizational work to give its models the context they need to be useful, reliable, and worth the compute spent on them?</p>
+
+            <p>The deeper shift is cultural. The organizations that benefit most from AI will not be the ones that "talk" to models the best—they will be the ones that become relentlessly clear about what they know, how that knowledge is structured, and how it is governed. In that sense, context engineering is less a new AI trick than a return to a familiar leadership responsibility: turning information chaos into a system that smart people—and now smart machines—can actually use.</p>
+        </section>
+
+        <hr class="divider">
+
+        <section class="ai-disclosure" style="background-color: #f9f9f9; padding: 24px; border-left: 4px solid #0066cc; margin-bottom: 48px; border-radius: 4px;">
+            <h2 style="font-size: 20px; margin-bottom: 16px;">AI Disclosure</h2>
+            <p style="font-size: 17px; line-height: 1.6; margin-bottom: 0;">This article was curated and enhanced with the assistance of Claude (Anthropic's Claude 3.5 Sonnet), a large language model, for research synthesis, content organization, and editorial refinement. All substantive content, perspectives, and conclusions were reviewed, validated, and approved by the human author. Research sources were independently verified and citations were checked for accuracy and relevance.</p>
+        </section>
+
+        <section class="references">
+            <h2>References</h2>
+            
+            <p>Anthropic. (2024, November). <em>Model Context Protocol</em>. Retrieved from <a href="https://www.anthropic.com/news/model-context-protocol" target="_blank">https://www.anthropic.com/news/model-context-protocol</a></p>
+
+            <p>Artiquare. (2024, June 6). <em>Rise and limits of basic retrieval‑augmented generation</em>.</p>
+
+            <p>Cognizant. (2025). <em>What is context engineering?</em> Retrieved from <a href="https://www.cognizant.com/us/en/glossary/context-engineering" target="_blank">https://www.cognizant.com/us/en/glossary/context-engineering</a></p>
+
+            <p>Contextual AI. (2025, January). <em>RAG 2.0 Platform</em>. Retrieved from <a href="https://contextual.ai" target="_blank">https://contextual.ai</a></p>
+
+            <p>Data Science Dojo. (2025). <em>What is Context Engineering? The New Foundation for Reliable AI and RAG Systems</em>. Retrieved from <a href="https://datasciencedojo.com/blog/what-is-context-engineering/" target="_blank">https://datasciencedojo.com/blog/what-is-context-engineering/</a></p>
+
+            <p>Hämäläinen, H. (2024, March 27). <em>Enhancing generative AI for accessing enterprise knowledge</em>.</p>
+
+            <p>LangChain. (2025). <em>State of AI Agents report</em>.</p>
+
+            <p>Litan, A. (2025, October 6). <em>Context Engineering Is the New Prompt Engineering</em>. Gartner. Retrieved from <a href="https://www.gartner.com/en/articles/context-engineering" target="_blank">https://www.gartner.com/en/articles/context-engineering</a></p>
+
+            <p>McKinsey & Company. (2023, August 1). <em>Rewiring the way McKinsey works with Lilli, our generative AI platform</em>.</p>
+
+            <p>McKinsey & Company. (2024, March 3). <em>The competitive advantage of generative AI: A generative AI reset—Rewiring to turn potential into value in 2024</em>.</p>
+
+            <p>PromptingGuide.ai. (2022, December 31). <em>Retrieval‑augmented generation (RAG) for LLMs</em>.</p>
+
+            <p>Ransbotham, S., & colleagues. (2025, October 7). <em>5 critical skills leaders need in the age of AI</em>. <em>Harvard Business Review</em>.</p>
+
+            <p>Stanford Institute for Human‑Centered Artificial Intelligence. (2025). <em>Artificial Intelligence Index Report 2025</em>.</p>
+        </section>
+    </article>
+</body>
+</html>
