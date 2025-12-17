@@ -4,7 +4,11 @@
   <img src="context-engineering.png" alt="Context Engineering Visualization" width="700" style="max-width: 100%; height: auto; margin: 2em 0;">
 </p>
 
-#### Curated by: Souriya Khaosanga
+**By Souriya Khaosanga**
+
+*Published: December 17, 2025 • 12 min read • AI Strategy*
+
+---
 
 For a brief moment, "prompt engineering" looked like the scarce skill in AI. As systems have moved from demos to production, practitioners have reached a different conclusion: the real leverage is not in writing magic incantations, but in designing the information environment that models operate in.
 
@@ -53,6 +57,8 @@ The deeper shift is cultural. The organizations that benefit most from AI will n
 ## AI Disclosure
 
 This article was curated and enhanced with the assistance of Claude (Anthropic's Claude 3.5 Sonnet), a large language model, for research synthesis, content organization, and editorial refinement. All substantive content, perspectives, and conclusions were reviewed, validated, and approved by the human author. Research sources were independently verified and citations were checked for accuracy and relevance.
+
+*Last updated: December 17, 2025*
 
 ---
 
